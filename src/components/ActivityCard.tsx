@@ -1,5 +1,6 @@
 import { Card, Heading, Text, Pill } from "@noahwright/design";
 import type { Activity } from "../data/activities";
+import { COPY } from "../content/copy";
 
 export default function ActivityCard({ activity }: { activity: Activity }) {
   return (
@@ -11,7 +12,7 @@ export default function ActivityCard({ activity }: { activity: Activity }) {
         <div style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap" }}>
           {activity.href && (
             <Pill size="small" variant="confirm">
-              ▶ Play now
+              {COPY.home.playNow.text}
             </Pill>
           )}
           {activity.tags.map((tag) => (

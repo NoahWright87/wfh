@@ -3,13 +3,14 @@ import "@noahwright/design/styles.css";
 import "../styles/global.css";
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
+import { COPY } from "../content/copy";
 
 export interface Props {
   title: string;
   description?: string;
 }
 
-const { title, description = "Dumb little games and team-building activities for remote teams." } = Astro.props;
+const { title, description = COPY.site.description.text } = Astro.props;
 ---
 
 <!doctype html>

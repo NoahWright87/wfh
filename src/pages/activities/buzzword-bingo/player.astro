@@ -2,9 +2,10 @@
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import { Container } from "@noahwright/design";
 import PlayerCard from "../../../components/games/buzzword-bingo/PlayerCard";
+import { COPY } from "../../../content/copy";
 ---
 
-<BaseLayout title="Buzzword Bingo · Player" description="Player view for Buzzword Bingo — mark your card as the host calls words.">
+<BaseLayout title="Buzzword Bingo · Player" description={COPY.buzzwordBingo.player.metaDescription.text}>
   <Container padding="lg" itemSpacing="lg">
     <PlayerCard client:load />
   </Container>
