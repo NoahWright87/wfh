@@ -2,9 +2,10 @@
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import { Container } from "@noahwright/design";
 import HostBoard from "../../../components/games/buzzword-bingo/HostBoard";
+import { COPY } from "../../../content/copy";
 ---
 
-<BaseLayout title="Buzzword Bingo · Host" description="Host view for Buzzword Bingo — share this screen with the group.">
+<BaseLayout title="Buzzword Bingo · Host" description={COPY.buzzwordBingo.host.metaDescription.text}>
   <Container padding="lg" itemSpacing="lg">
     <HostBoard client:load />
   </Container>

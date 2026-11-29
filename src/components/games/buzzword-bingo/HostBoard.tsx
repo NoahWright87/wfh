@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Button, Heading, Pill, Text } from "@noahwright/design";
 import { BUZZWORDS } from "../../../data/buzzwords";
 import { shuffle } from "../../../lib/bingo";
+import { COPY } from "../../../content/copy";
 import "../../../styles/buzzword-bingo.css";
 
 const CALLED_KEY = "wfh-bingo-host-called";
@@ -54,7 +55,7 @@ export default function HostBoard() {
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: "2rem" }}>
       <div className="called-word-display">
-        <Heading level={1}>{currentWord ?? "Ready when you are"}</Heading>
+        <Heading level={1}>{currentWord ?? COPY.buzzwordBingo.host.notStarted.text}</Heading>
       </div>
 
       <div style={{ display: "flex", gap: "1rem", justifyContent: "center" }}>
@@ -71,7 +72,7 @@ export default function HostBoard() {
           Called ({called.length}/{BUZZWORDS.length})
         </Heading>
         <div className="called-history">
-          {called.length === 0 && <Text tone="muted">Nothing called yet.</Text>}
+          {called.length === 0 && <Text tone="muted">{COPY.buzzwordBingo.host.nothingCalled.text}</Text>}
           {called.map((word) => (
             <Pill key={word} variant="secondary">
               {word}

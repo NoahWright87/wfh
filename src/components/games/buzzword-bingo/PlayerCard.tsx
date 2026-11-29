@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Button, Heading, Text } from "@noahwright/design";
 import { BUZZWORDS } from "../../../data/buzzwords";
 import { CARD_SIZE, FREE_SPACE, FREE_SPACE_INDEX, checkBingo, generateCard } from "../../../lib/bingo";
+import { COPY } from "../../../content/copy";
 import "../../../styles/buzzword-bingo.css";
 
 const CARD_KEY = "wfh-bingo-player-card";
@@ -75,8 +76,7 @@ export default function PlayerCard() {
       )}
 
       <Text align="center" tone="muted">
-        Tap a square as you hear the host call it out. Get five in a row —
-        across, down, or diagonal — to win.
+        {COPY.buzzwordBingo.player.howToPlay.text}
       </Text>
 
       <div className="bingo-card">
