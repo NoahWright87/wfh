@@ -40,7 +40,7 @@ export const COPY = {
     heading: { author: "ai", text: "Team activities for working from home" },
     intro: {
       author: "ai",
-      text: "A growing pile of dumb little games and team-building activities. No backend, no sign-up — just pick one and go.",
+      text: "A growing pile of dumb little games and team-building activities. No sign-up, just pick one and go.",
     },
     /** Pill on cards for activities that are ready to play. */
     playNow: { author: "ai", text: "▶ Play now" },
