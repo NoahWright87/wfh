@@ -4,12 +4,17 @@ import ActivityCard from "../components/ActivityCard";
 import { Heading, Text, Container } from "@noahwright/design";
 import { activities } from "../data/activities";
 import { COPY } from "../content/copy";
+import { paragraphs } from "../lib/richText";
 ---
 
 <BaseLayout title="Home">
   <Container padding="lg" itemSpacing="lg">
     <Heading level={1} align="center">{COPY.home.heading.text}</Heading>
-    <Text align="center" tone="muted">{COPY.home.intro.text}</Text>
+    {paragraphs(COPY.home.intro.text).map((parts) => (
+      <Text align="center" tone="muted">
+        {parts.map((part) => (typeof part === "string" ? part : <a href={part.href}>{part.text}</a>))}
+      </Text>
+    ))}
 
     <div class="activity-grid">
       {activities.map((activity) => (
