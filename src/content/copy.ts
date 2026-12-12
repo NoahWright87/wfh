@@ -38,9 +38,13 @@ export const COPY = {
 
   home: {
     heading: { author: "ai", text: "Team activities for working from home" },
+    /** Paragraphs are split on a blank line; `[words](url)` becomes a link. */
     intro: {
-      author: "ai",
-      text: "A growing pile of dumb little games and team-building activities. No backend, no sign-up — just pick one and go.",
+      author: "noah",
+      text: [
+        "My own little collection of icebreakers, games, activities, and other \"mandatory fun\" for WFH teams. Bond with your team, decompress, get to know each other, or just burn time while you wait for the clock to hit 5PM.",
+        "Got suggestions for other activities? [File an Issue with your request](https://github.com/NoahWright87/wfh/issues/new) and I'll see what I can do! 😊",
+      ].join("\n\n"),
     },
     /** Pill on cards for activities that are ready to play. */
     playNow: { author: "ai", text: "▶ Play now" },
