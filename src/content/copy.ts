@@ -37,7 +37,7 @@ export const COPY = {
   },
 
   home: {
-    heading: { author: "ai", text: "Team activities for working from home" },
+    heading: { author: "ai", text: "Team games and activities for working from home" },
     /** Paragraphs are split on a blank line; `[words](url)` becomes a link. */
     intro: {
       author: "noah",
