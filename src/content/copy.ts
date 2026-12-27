@@ -37,7 +37,11 @@ export const COPY = {
   },
 
   home: {
-    heading: { author: "ai", text: "Team activities for working from home" },
+    /** The big heading: rotates through these, one per line, each fading into the next. */
+    headingItems: {
+      author: "noah",
+      text: ["Casual games", "Work appropriate icebreakers", "Team building activities"].join("\n"),
+    },
     /** Paragraphs are split on a blank line; `[words](url)` becomes a link. */
     intro: {
       author: "noah",
