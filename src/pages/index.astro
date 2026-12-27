@@ -1,7 +1,8 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import ActivityCard from "../components/ActivityCard";
-import { Heading, Text, Container } from "@noahwright/design";
+import HomeHeading from "../components/HomeHeading";
+import { Text, Container } from "@noahwright/design";
 import { activities } from "../data/activities";
 import { COPY } from "../content/copy";
 import { paragraphs } from "../lib/richText";
@@ -9,7 +10,7 @@ import { paragraphs } from "../lib/richText";
 
 <BaseLayout title="Home">
   <Container padding="lg" itemSpacing="lg">
-    <Heading level={1} align="center">{COPY.home.heading.text}</Heading>
+    <HomeHeading client:load />
     {paragraphs(COPY.home.intro.text).map((parts) => (
       <Text align="center" tone="muted">
         {parts.map((part) => (typeof part === "string" ? part : <a href={part.href}>{part.text}</a>))}
