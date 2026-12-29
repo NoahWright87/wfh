@@ -2,9 +2,6 @@
 dist/
 .astro/
 
-# generated at build time (see scripts/build-theme.ts)
-public/theme.css
-
 # dependencies
 node_modules/
 
