@@ -1,12 +1,13 @@
-import { Footer, Text } from "@noahwright/design";
-import { COPY } from "../content/copy";
-
-const YEAR = new Date().getFullYear();
+import { Footer, Link, Text } from "@noahwright/design";
 
 export default function SiteFooter() {
   return (
     <Footer
-      bottom={<Text tone="muted">© {YEAR} WFH Activities. {COPY.site.footerTagline.text}</Text>}
+      bottom={
+        <Text tone="muted">
+          © <Link href="https://noahwright.dev">Noah Wright</Link>
+        </Text>
+      }
     />
   );
 }
