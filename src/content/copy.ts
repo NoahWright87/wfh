@@ -32,8 +32,6 @@ export const COPY = {
   site: {
     /** Default meta description for pages that don't set their own. */
     description: { author: "ai", text: "Dumb little games and team-building activities for remote teams." },
-    /** Footer line after "© {year} WFH Activities." */
-    footerTagline: { author: "ai", text: "Dumb little games for remote teams." },
   },
 
   home: {
