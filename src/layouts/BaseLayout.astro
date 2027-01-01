@@ -21,7 +21,6 @@ const { title, description = COPY.site.description.text } = Astro.props;
     <title>{title} · WFH Activities</title>
     <meta name="description" content={description} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="/theme.css" />
     <!-- Applies the saved/system theme before first paint to avoid a light/dark flash. -->
     <script is:inline>
       (function () {

@@ -4,10 +4,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build:theme": "tsx scripts/build-theme.ts",
-    "dev": "npm run build:theme && astro dev",
+    "dev": "astro dev",
     "start": "astro dev",
-    "build": "npm run build:theme && astro check && astro build",
+    "build": "astro check && astro build",
     "preview": "astro preview",
     "astro": "astro"
   },
@@ -23,7 +22,6 @@
     "@types/node": "^26.1.2",
     "@types/react": "^18.3.18",
     "@types/react-dom": "^18.3.5",
-    "tsx": "^4.19.2",
     "typescript": "^5.7.3"
   }
 }
